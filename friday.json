@@ -1,818 +1,819 @@
 {
- "edition": "2026-11-20",
+ "edition": "2026-11-27",
  "title": "Friday 50",
- "week": "14 – 20 November 2026",
+ "week": "21 – 27 November 2026",
  "questions": [
   {
    "c": "news",
    "s": "World news",
-   "d": 1,
-   "q": "Donald Trump, Xi Jinping and Vladimir Putin held their first three-way meeting at APEC in which Chinese city?",
-   "a": "Shenzhen",
+   "d": 3,
+   "q": "COP31 ended without adopting its main decision, the first climate summit to do so since which one?",
+   "a": "Copenhagen 2009",
    "w": [
-    "Beijing",
-    "Shanghai",
-    "Guangzhou"
+    "Kyoto 1997",
+    "Paris 2015",
+    "Glasgow 2021"
    ],
    "alt": [],
-   "f": "Their joint statement said a nuclear war can never be won and must never be fought.",
+   "f": "About 90 countries rejected the draft because it did not mention fossil fuels.",
    "mc": 1,
-   "src": "https://www.cnn.com/2026/11/19/politics/trump-putin-xi-meeting-takeaways"
-  },
-  {
-   "c": "news",
-   "s": "World news",
-   "d": 1,
-   "q": "Trump's Asia trip began at the ASEAN summit in which capital city?",
-   "a": "Manila",
-   "w": [
-    "Jakarta",
-    "Bangkok",
-    "Hanoi"
-   ],
-   "alt": [],
-   "f": "It was the 49th ASEAN Summit, hosted by Philippine President Ferdinand Marcos Jr.",
-   "mc": 1,
-   "src": "https://www.inquirer.com/news/nation-world/donald-trump-philippines-economic-deals-20261117.html"
+   "src": "https://www.cnn.com/2026/11/22/climate/cop31-summit-collapses-in-fossil-fuel-failure"
   },
   {
    "c": "news",
    "s": "World news",
    "d": 2,
-   "q": "Ukraine brought down part of the road section of which bridge linking Russia to occupied Crimea?",
-   "a": "Kerch Bridge",
+   "q": "Indonesia's president nominated replacements for Vice-President Gibran Rakabuming Raka, the son of which former president?",
+   "a": "Joko Widodo",
    "w": [
-    "Antonivskyi Bridge",
-    "Chonhar Bridge",
-    "Kakhovka Bridge"
+    "Susilo Bambang Yudhoyono",
+    "Megawati Sukarnoputri",
+    "B. J. Habibie"
    ],
    "alt": [],
-   "f": "The bridge had also been hit in October 2022 and July 2023; the Kremlin says it will rebuild.",
+   "f": "The People's Consultative Assembly is due to choose a new vice-president on 11 December.",
    "mc": 1,
-   "src": "https://www.cnn.com/2026/11/17/europe/ukraine-russia-kerch-bridge-intl-hnk"
+   "src": "https://en.antaranews.com/news/444743/prabowo-nominates-amran-sugiono-for-vice-presidency-candidates"
   },
   {
    "c": "news",
    "s": "World news",
    "d": 2,
-   "q": "Which country's president, Ukhnaa Khurelsukh, announced his resignation over corruption allegations?",
-   "a": "Mongolia",
+   "q": "A South African court set aside the Phala Phala impeachment report against which president?",
+   "a": "Cyril Ramaphosa",
    "w": [
-    "Kazakhstan",
-    "Kyrgyzstan",
-    "Uzbekistan"
+    "Jacob Zuma",
+    "Thabo Mbeki",
+    "Paul Mashatile"
    ],
    "alt": [],
-   "f": "He denies the allegations, which relate to a railway contract; parliament must approve the resignation.",
+   "f": "The Western Cape High Court also set aside Parliament's steps based on it; an appeal is expected.",
    "mc": 1,
-   "src": "https://www.ajc.com/news/2026/11/mongolias-president-says-he-will-step-down-after-facing-accusations-of-corruption/"
+   "src": "https://www.dailymaverick.co.za/article/2026-11-25-ramaphosa-wins-in-court-but-the-phala-phala-saga-is-by-no-means-over/"
+  },
+  {
+   "c": "news",
+   "s": "World news",
+   "d": 1,
+   "q": "What were the names of the two turkeys Donald Trump pardoned ahead of Thanksgiving?",
+   "a": "Freedom and Feathers",
+   "w": [
+    "Liberty and Bell",
+    "Peach and Blossom",
+    "Chip and Dale"
+   ],
+   "alt": [],
+   "f": "Both West Virginia birds are retiring to Texas A&M University.",
+   "mc": 1,
+   "src": "https://www.pbs.org/newshour/politics/watch-live-trump-holds-2026-white-house-turkey-pardon-with-freedom-and-feathers"
   },
   {
    "c": "news",
    "s": "World news",
    "d": 3,
-   "q": "Israel's Knesset elected a new speaker allied with Gadi Eisenkot. Who?",
-   "a": "Matan Kahana",
+   "q": "Gadi Eisenkot agreed his first coalition pact with a party led by whom?",
+   "a": "Avigdor Lieberman",
    "w": [
-    "Ofir Katz",
-    "Amir Ohana",
-    "Yuli Edelstein"
+    "Naftali Bennett",
+    "Yair Lapid",
+    "Itamar Ben-Gvir"
    ],
    "alt": [],
-   "f": "He won 66–52, replacing Netanyahu ally Amir Ohana.",
+   "f": "Eisenkot has until 6 December to form a government, with a possible 14-day extension.",
    "mc": 1,
-   "src": "https://www.al-monitor.com/originals/2026/11/eisenkot-led-bloc-replaces-netanyahu-ally-knesset-speaker"
-  },
-  {
-   "c": "news",
-   "s": "World news",
-   "d": 1,
-   "q": "Iran fired drones at a US radar in which Gulf state, home to the US Navy's Fifth Fleet?",
-   "a": "Bahrain",
-   "w": [
-    "Qatar",
-    "Kuwait",
-    "United Arab Emirates"
-   ],
-   "alt": [],
-   "f": "The drones were intercepted; it was the third such attack in five days.",
-   "mc": 1,
-   "src": "https://www.npr.org/2026/11/17/nx-s1-6044255/us-iran-war-latest-bahrain"
+   "src": "https://www.aljazeera.com/news/2026/11/25/israels-eisenkot-secures-first-coalition-partner-in-bid-to-form-government"
   },
   {
    "c": "news",
    "s": "World news",
    "d": 2,
-   "q": "A revised COP31 draft deal released on Thursday dropped every reference to what?",
-   "a": "Fossil fuels",
+   "q": "Spain votes on Sunday. Who leads the People's Party, ahead in the polls?",
+   "a": "Alberto Núñez Feijóo",
    "w": [
-    "Deforestation",
-    "Methane from livestock",
-    "Carbon capture"
+    "Santiago Abascal",
+    "Pedro Sánchez",
+    "Isabel Díaz Ayuso"
    ],
    "alt": [],
-   "f": "Australia's Chris Bowen, chairing the talks, vowed to stay until there is consensus.",
+   "f": "A majority needs 176 of the 350 seats in Congress.",
    "mc": 1,
-   "src": "https://www.france24.com/en/live-news/20261119-cop31-draft-climate-deal-removes-mention-of-fossil-fuels"
+   "src": "https://www.bloomberg.com/news/articles/2026-11-23/spain-poll-shows-feijoo-on-track-to-oust-sanchez-as-premier"
+  },
+  {
+   "c": "news",
+   "s": "World news",
+   "d": 1,
+   "q": "An Ebola outbreak that passed 12,000 confirmed cases this week is in which country?",
+   "a": "DR Congo",
+   "w": [
+    "Uganda",
+    "Sierra Leone",
+    "Guinea"
+   ],
+   "alt": [
+    "Democratic Republic of the Congo",
+    "Congo"
+   ],
+   "f": "It is the largest Ebola outbreak recorded in the country; the WHO has approved trials of two candidate vaccines.",
+   "mc": 1,
+   "src": "https://euronews.com/2026/11/26/ebola-cases-in-congo-surpass-12000-in-fastest-growing-outbreak"
   },
   {
    "c": "news",
    "s": "Australia",
    "d": 1,
-   "q": "Who was named 2027 Queensland Australian of the Year?",
-   "a": "Robert Irwin",
+   "q": "Molly Meldrum, who died this week aged 83, was best known as the face of which music TV show?",
+   "a": "Countdown",
    "w": [
-    "Bindi Irwin",
-    "Terri Irwin",
-    "Steve Baxter"
+    "Rage",
+    "Sounds",
+    "Video Hits"
    ],
    "alt": [],
-   "f": "His mother Terri accepted the award for him; the national winner is named on 25 January.",
+   "f": "His family accepted the Victorian government's offer of a state funeral.",
    "mc": 1,
-   "src": "https://www.thesenior.com.au/story/9392698/robert-irwin-named-2027-queensland-australian-of-the-year/"
-  },
-  {
-   "c": "news",
-   "s": "Australia",
-   "d": 2,
-   "q": "Which Ipswich sprinter was named Queensland's Young Australian of the Year?",
-   "a": "Gout Gout",
-   "w": [
-    "Lachlan Kennedy",
-    "Rohan Browning",
-    "Jake Doran"
-   ],
-   "alt": [],
-   "f": "Carmel Crouch AM was named Senior Australian of the Year for Queensland.",
-   "mc": 1,
-   "src": "https://www.thesenior.com.au/story/9392698/robert-irwin-named-2027-queensland-australian-of-the-year/"
-  },
-  {
-   "c": "news",
-   "s": "Australia",
-   "d": 3,
-   "q": "Hailstones about 10 cm across were reported at Mt Tarampa on Monday. Which council area is it in?",
-   "a": "Somerset",
-   "w": [
-    "Lockyer Valley",
-    "Scenic Rim",
-    "Toowoomba"
-   ],
-   "alt": [],
-   "f": "Hail of 7–8 cm also fell around Gatton and Helidon.",
-   "mc": 1,
-   "src": "https://www.abc.net.au/news/2026-11-16/south-east-queensland-severe-thunderstorms/107379998"
-  },
-  {
-   "c": "news",
-   "s": "Australia",
-   "d": 3,
-   "q": "A magnitude 6.6 earthquake felt in Darwin and Katherine struck beneath which sea?",
-   "a": "Banda Sea",
-   "w": [
-    "Arafura Sea",
-    "Timor Sea",
-    "Coral Sea"
-   ],
-   "alt": [],
-   "f": "More than 460 Australians reported feeling it; there was no tsunami threat.",
-   "mc": 1,
-   "src": "https://www.abc.net.au/news/2026-11-17/magnitude-6-6-earthquake-indonesia-tremors-felt-in-darwin/107393396"
+   "src": "https://www.abc.net.au/news/2026-11-23/molly-meldrum-dead-tributes-aus-music-champion/107415810"
   },
   {
    "c": "news",
    "s": "Australia",
    "d": 1,
-   "q": "In which Brisbane park are early works under way for the 2032 Olympic stadium?",
-   "a": "Victoria Park",
+   "q": "A lightning-sparked bushfire burnt more than a tenth of Flinders Island. Which state is it in?",
+   "a": "Tasmania",
    "w": [
-    "Roma Street Parklands",
-    "Musgrave Park",
-    "New Farm Park"
+    "Victoria",
+    "South Australia",
+    "New South Wales"
    ],
    "alt": [],
-   "f": "The 63,000-seat stadium will host the opening and closing ceremonies and athletics.",
+   "f": "Residents were sheltered at Whitemark, and Victorian sailors offered to ferry people to safety.",
    "mc": 1,
-   "src": "https://www.abc.net.au/news/2026-11-18/queensland-olympic-stadium-victoria-park-gabba-demolition/107399032"
+   "src": "https://www.abc.net.au/news/2026-11-26/flinders-island-bushfire-thursday-making-significant-run/107425982"
   },
   {
    "c": "news",
    "s": "Australia",
    "d": 2,
-   "q": "Australia signed a US-led agreement protecting supply chains for which technology?",
-   "a": "Advanced AI",
+   "q": "Craig Emery resigned this week as commissioner of which Queensland service?",
+   "a": "Queensland Ambulance Service",
    "w": [
-    "Nuclear submarines",
-    "Electric vehicle batteries",
-    "Solar panels"
+    "Queensland Police Service",
+    "Queensland Fire Department",
+    "State Emergency Service"
    ],
    "alt": [],
-   "f": "The deal covers the sensitive technology and inputs that advanced AI depends on.",
+   "f": "Deputy Commissioner David Hartley is acting commissioner amid pressure over ambulance ramping.",
    "mc": 1,
-   "src": "https://www.abc.net.au/news/2026-11-17/australia-signs-us-led-ai-supply-chain-agreement/107392252"
+   "src": "https://www.abc.net.au/news/2026-11-26/qld-ambulance-service-commissioner-resigns/107429060"
   },
   {
    "c": "news",
-   "s": "Business",
-   "d": 2,
-   "q": "Australia's October unemployment rate was the highest since which year?",
-   "a": "2021",
+   "s": "Australia",
+   "d": 3,
+   "q": "The Mt Carbine mine in Far North Queensland will supply the US military with which metal?",
+   "a": "Tungsten",
    "w": [
-    "2019",
-    "2020",
-    "2023"
+    "Lithium",
+    "Cobalt",
+    "Vanadium"
    ],
    "alt": [],
-   "f": "It was the third monthly rise in a row; employment fell when economists expected a gain.",
+   "f": "From 1 January the US bars defence contractors from using the metal from China, Russia, Iran or North Korea.",
    "mc": 1,
-   "src": "https://www.abs.gov.au/media-centre/media-releases/unemployment-rate-rises-49"
+   "src": "https://www.indailyqld.com.au/news/just-in/2026/11/25/qld-mine-scores-us-deal-for-fighter-jets-subs"
+  },
+  {
+   "c": "news",
+   "s": "Australia",
+   "d": 3,
+   "q": "About 110 Queensland football clubs refused to sign Football Queensland's 2027 agreement in a row over what?",
+   "a": "Registration and entry fees",
+   "w": [
+    "Artificial pitches",
+    "Referee shortages",
+    "Night-game curfews"
+   ],
+   "alt": [],
+   "f": "The clubs voted unanimously, calling themselves Football Clubs United.",
+   "mc": 1,
+   "src": "https://www.abc.net.au/news/2026-11-25/local-clubs-threaten-break-away-football-queensland/107423770"
+  },
+  {
+   "c": "news",
+   "s": "Australia",
+   "d": 1,
+   "q": "Australia signed a treaty making it the main security partner of which Pacific nation?",
+   "a": "Solomon Islands",
+   "w": [
+    "Papua New Guinea",
+    "Vanuatu",
+    "Fiji"
+   ],
+   "alt": [],
+   "f": "The treaty, signed in Canberra, includes no foreign military bases.",
+   "mc": 1,
+   "src": "https://www.abc.net.au/news/2026-11-25/australia-signs-pact-with-solomon-islands-in-blow-to-china/107424550"
   },
   {
    "c": "news",
    "s": "Business",
    "d": 1,
-   "q": "Wages rose 3.5% over the year while inflation is 4.3%. So real wages are doing what?",
-   "a": "Falling",
+   "q": "Who did Nvidia's board reinstate as CEO, less than two weeks after he resigned?",
+   "a": "Jensen Huang",
    "w": [
-    "Rising",
-    "Holding steady",
-    "Hitting a record high"
+    "Colette Kress",
+    "Harvey Jones",
+    "Lisa Su"
    ],
    "alt": [],
-   "f": "When prices rise faster than pay, what each pay packet buys shrinks.",
+   "f": "Colette Kress returns to her role as chief financial officer.",
    "mc": 1,
-   "src": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/wage-price-index-australia/latest-release"
+   "src": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
   },
   {
    "c": "news",
    "s": "Business",
    "d": 2,
-   "q": "After the jobs data the Australian dollar fell to a 2026 low of about how much?",
-   "a": "67 US cents",
+   "q": "Private business investment jumped 12.2% in the September quarter, driven mainly by what?",
+   "a": "Data centres",
    "w": [
-    "62 US cents",
-    "72 US cents",
-    "75 US cents"
+    "Mining equipment",
+    "New housing",
+    "Wind and solar farms"
    ],
    "alt": [],
-   "f": "Earlier in November it had been above 70 US cents.",
+   "f": "It was the biggest quarterly rise since September 2011, during the mining boom.",
    "mc": 1,
-   "src": "https://www.abc.net.au/news/2026-11-19/asx-markets-business-news-live-updates-thursday-19-november/107401802"
+   "src": "https://www.abs.gov.au/media-centre/media-releases/data-centre-investment-continues-drive-new-capital-expenditure"
+  },
+  {
+   "c": "news",
+   "s": "Business",
+   "d": 2,
+   "q": "Electricity prices rose about 25% in the year to October, mainly because what ended?",
+   "a": "Commonwealth energy bill rebates",
+   "w": [
+    "Solar feed-in tariffs",
+    "Daylight saving",
+    "The gas export reservation"
+   ],
+   "alt": [],
+   "f": "Housing costs were the biggest overall contributor to inflation.",
+   "mc": 1,
+   "src": "https://www.abc.net.au/news/2026-11-25/abs-october-cpi-inflation-rises-year-/107424668"
   },
   {
    "c": "news",
    "s": "Business",
    "d": 3,
-   "q": "Gold fell below which level for the first time since September 2025?",
-   "a": "US$3,800 an ounce",
+   "q": "Which US measure, the Fed's preferred inflation gauge, rose to 3.8% in October?",
+   "a": "PCE price index",
    "w": [
-    "US$2,500 an ounce",
-    "US$4,500 an ounce",
-    "US$5,000 an ounce"
+    "Consumer price index",
+    "Producer price index",
+    "Employment cost index"
    ],
    "alt": [],
-   "f": "It is down about a third from its record near US$5,600 in January.",
+   "f": "Markets now price a quarter-point Fed rate hike in December as near-certain.",
    "mc": 1,
-   "src": "https://www.cnbc.com/2026/11/18/gold-slides-to-over-one-year-low-on-firm-dollar-us-rate-outlook.html"
+   "src": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html"
   },
   {
    "c": "news",
    "s": "Business",
-   "d": 3,
-   "q": "Anthropic, maker of the Claude AI models, listed on Nasdaq under which ticker?",
-   "a": "ANT",
+   "d": 2,
+   "q": "After the inflation data, the Australian dollar briefly dipped below what level?",
+   "a": "66 US cents",
    "w": [
-    "ANTH",
-    "CLDE",
-    "AIAI"
+    "60 US cents",
+    "70 US cents",
+    "72 US cents"
    ],
    "alt": [],
-   "f": "It priced at US$83 a share and raised about US$81 billion, a record IPO.",
+   "f": "That was a new low for 2026, before it recovered to about 66.4 cents.",
    "mc": 1,
-   "src": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html"
+   "src": "https://www.abc.net.au/news/2026-11-25/abs-october-cpi-inflation-rises-year-/107424668"
+  },
+  {
+   "c": "news",
+   "s": "Science",
+   "d": 1,
+   "q": "Shenzhou-24 carried the first foreign astronaut to China's Tiangong station. Which country is he from?",
+   "a": "Pakistan",
+   "w": [
+    "Saudi Arabia",
+    "Indonesia",
+    "Brazil"
+   ],
+   "alt": [],
+   "f": "Muhammad Zeeshan Ali is also the first Pakistani in space.",
+   "mc": 1,
+   "src": "https://www.space.com/space-exploration/human-spaceflight/china-shenzhou-24-first-international-astronaut-launch-tiangong-space-station"
+  },
+  {
+   "c": "news",
+   "s": "Science",
+   "d": 3,
+   "q": "ESA's Euclid found the most distant quasar known, nicknamed after a prehistoric fort in which country?",
+   "a": "Ireland",
+   "w": [
+    "Scotland",
+    "Wales",
+    "Iceland"
+   ],
+   "alt": [],
+   "f": "'Dún Aonghasa' is seen as it was 630 million years after the Big Bang.",
+   "mc": 1,
+   "src": "https://www.popsci.com/science/oldest-quasar-euclid-telescope/"
   },
   {
    "c": "news",
    "s": "Science",
    "d": 2,
-   "q": "SpaceX caught a Starship upper stage for the first time, using tower arms nicknamed what?",
-   "a": "Chopsticks",
+   "q": "Which country's uncrewed cargo ship docked at the International Space Station on US Thanksgiving?",
+   "a": "Russia",
    "w": [
-    "Pincers",
-    "Tongs",
-    "Claws"
+    "Japan",
+    "United States",
+    "India"
    ],
    "alt": [],
-   "f": "The booster's own catch was aborted, and it was destroyed over the Gulf of Mexico.",
+   "f": "Progress 97 brought about three tonnes of food, fuel and supplies.",
    "mc": 1,
-   "src": "https://www.npr.org/2026/11/14/g-s1-153786/spacex-successfully-catches-starship-and-makes-history"
-  },
-  {
-   "c": "news",
-   "s": "Tech",
-   "d": 2,
-   "q": "A failed Vulcan rocket launch destroyed 40 internet satellites belonging to which company?",
-   "a": "Amazon",
-   "w": [
-    "SpaceX",
-    "OneWeb",
-    "Telstra"
-   ],
-   "alt": [],
-   "f": "They were for Amazon's Leo network; it was the first of 38 Vulcan launches Amazon has booked.",
-   "mc": 1,
-   "src": "https://www.datacenterdynamics.com/en/news/amazon-loses-40-satellites-after-ula-rocket-launch-anomaly/"
+   "src": "https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-docks-to-station-on-thanksgiving-day/"
   },
   {
    "c": "news",
    "s": "Health",
    "d": 3,
-   "q": "The US lost its measles elimination status this week. Since which year had it held it?",
-   "a": "2000",
+   "q": "Congo's Ebola outbreak is caused by which strain, for which no vaccine is yet approved?",
+   "a": "Bundibugyo",
    "w": [
-    "1990",
-    "2010",
-    "1978"
+    "Zaire",
+    "Sudan",
+    "Reston"
    ],
    "alt": [],
-   "f": "Status is lost when the same strain spreads continuously for 12 months or more.",
+   "f": "The Zaire strain does have an approved vaccine, which is why this outbreak is so hard to contain.",
    "mc": 1,
-   "src": "https://www.healio.com/news/pediatrics/20261117/us-loses-measles-elimination-status-paho-announces"
-  },
-  {
-   "c": "news",
-   "s": "Science",
-   "d": 3,
-   "q": "Astronomers watched a giant star swallow a Sun-sized companion in which galaxy?",
-   "a": "Andromeda",
-   "w": [
-    "Large Magellanic Cloud",
-    "Triangulum",
-    "Milky Way"
-   ],
-   "alt": [],
-   "f": "The study, published in Nature, is the first direct observation of such an event.",
-   "mc": 1,
-   "src": "https://www.abc.net.au/news/science/2026-11-19/scientists-watch-red-giant-star-eat-another-the-size-of-our-sun/107394074"
+   "src": "https://euronews.com/2026/11/26/ebola-cases-in-congo-surpass-12000-in-fastest-growing-outbreak"
   },
   {
    "c": "news",
    "s": "Stats",
    "d": 1,
-   "q": "What was Australia's unemployment rate in October?",
+   "q": "What was Australia's annual inflation rate for October?",
    "a": "4.9%",
    "w": [
-    "4.6%",
-    "4.7%",
-    "5.1%"
+    "4.3%",
+    "4.5%",
+    "5.2%"
    ],
    "alt": [],
-   "f": "About 44,000 jobs were lost in the month, mostly part-time.",
+   "f": "It was up from 4.3% in September, the highest in about three years.",
    "mc": 1,
-   "src": "https://www.abs.gov.au/media-centre/media-releases/unemployment-rate-rises-49"
-  },
-  {
-   "c": "news",
-   "s": "Stats",
-   "d": 2,
-   "q": "By how much did the Wage Price Index rise over the year to September?",
-   "a": "3.5%",
-   "w": [
-    "3.2%",
-    "3.9%",
-    "4.3%"
-   ],
-   "alt": [],
-   "f": "The 1.1% quarterly rise was the biggest since late 2023.",
-   "mc": 1,
-   "src": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/wage-price-index-australia/latest-release"
+   "src": "https://www.abc.net.au/news/2026-11-25/abs-october-cpi-inflation-rises-year-/107424668"
   },
   {
    "c": "news",
    "s": "Stats",
    "d": 3,
-   "q": "Nvidia's quarterly revenue, its first report since Jensen Huang's exit, was about how much?",
-   "a": "US$116 billion",
+   "q": "What was the trimmed mean, the RBA's preferred underlying inflation measure, for October?",
+   "a": "3.8%",
    "w": [
-    "US$58 billion",
-    "US$85 billion",
-    "US$250 billion"
+    "3.4%",
+    "3.6%",
+    "4.2%"
    ],
    "alt": [],
-   "f": "That was up 103% on a year earlier, and it guided to about US$130 billion next quarter.",
+   "f": "It rose from 3.6%; the RBA's target band is 2–3%.",
    "mc": 1,
-   "src": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
-  },
-  {
-   "c": "news",
-   "s": "Stats",
-   "d": 3,
-   "q": "Queensland's new construction productivity code covers public projects worth more than what?",
-   "a": "$150 million",
-   "w": [
-    "$50 million",
-    "$500 million",
-    "$1 billion"
-   ],
-   "alt": [],
-   "f": "It follows urgent recommendations from the inquiry into the CFMEU.",
-   "mc": 1,
-   "src": "https://www.abc.net.au/news/2026-11-17/qld-government-cfmeu-response/107394238"
+   "src": "https://www.abc.net.au/news/2026-11-25/abs-october-cpi-inflation-rises-year-/107424668"
   },
   {
    "c": "news",
    "s": "Stats",
    "d": 2,
-   "q": "About how many directly employed David Jones staff lose their jobs in the first round of cuts?",
-   "a": "About 1,700",
+   "q": "By how much did private new capital expenditure rise in the September quarter?",
+   "a": "12.2%",
    "w": [
-    "About 600",
-    "About 3,500",
-    "About 6,000"
+    "4.4%",
+    "6.1%",
+    "18.6%"
    ],
    "alt": [],
-   "f": "The figure is 1,689, and the union says only about one in ten was offered redeployment.",
+   "f": "Forecasters had expected about 4.4%.",
    "mc": 1,
-   "src": "https://www.mediaweek.com.au/1689-david-jones-staff-to-be-let-go-in-first-round-of-redundancies"
+   "src": "https://www.abs.gov.au/media-centre/media-releases/data-centre-investment-continues-drive-new-capital-expenditure"
   },
   {
-   "c": "pol",
-   "s": "Politics",
-   "d": 2,
-   "q": "Tony Burke raised the cap on third-year working holiday visas to what?",
-   "a": "25,000",
-   "w": [
-    "5,000",
-    "45,000",
-    "57,000"
-   ],
-   "alt": [],
-   "f": "The cap announced in September was 5,000; places are still handed out by ballot.",
-   "mc": 1,
-   "src": "https://www.thenewdaily.com.au/news/national/2026/11/17/backpacker-visa-rules-reversal"
-  },
-  {
-   "c": "pol",
-   "s": "Politics",
-   "d": 1,
-   "q": "At APEC, Anthony Albanese planned to raise China's 55% tariff on which Australian export?",
-   "a": "Beef",
-   "w": [
-    "Wine",
-    "Barley",
-    "Lobster"
-   ],
-   "alt": [],
-   "f": "The tariff applies once China's annual import quota is filled, which happened in June.",
-   "mc": 1,
-   "src": "https://www.abc.net.au/news/2026-11-18/federal-politics-live-blog-nov-18/107396066"
-  },
-  {
-   "c": "pol",
-   "s": "Politics",
-   "d": 2,
-   "q": "Jim Chalmers said December's mid-year budget update will include what?",
-   "a": "A substantial savings package",
-   "w": [
-    "Income tax cuts",
-    "A GST increase",
-    "A new mining tax"
-   ],
-   "alt": [],
-   "f": "He said it would cut enough, but not too much.",
-   "mc": 1,
-   "src": "https://www.abc.net.au/news/2026-11-17/chalmers-says-mid-year-budget-update-to-contain-cuts/107393416"
-  },
-  {
-   "c": "pol",
-   "s": "Politics",
+   "c": "news",
+   "s": "Stats",
    "d": 3,
-   "q": "Victoria's Liberals pledged a youth bootcamp at a former prison near which town?",
-   "a": "Shepparton",
+   "q": "What record spend is forecast for Black Friday to Cyber Monday in Australia?",
+   "a": "$7.2 billion",
    "w": [
-    "Bendigo",
-    "Ballarat",
-    "Mildura"
+    "$5.1 billion",
+    "$6.8 billion",
+    "$9.5 billion"
    ],
    "alt": [],
-   "f": "Labor's launch pledged to halve the planned surgery waiting list; Victorians vote on 28 November.",
+   "f": "That is about $920 per shopper over the four days.",
    "mc": 1,
-   "src": "https://www.abc.net.au/news/2026-11-15/labor-liberal-coalition-campaign-launches-health-youth-crime/107387220"
+   "src": "https://www.roymorgan.com/findings/10368-arc-roy-morgan-black-friday-cyber-monday-spending-forecasts-2026"
   },
   {
-   "c": "lng",
-   "s": "Words",
+   "c": "news",
+   "s": "Stats",
    "d": 2,
-   "q": "What does MYEFO, the mid-year budget update, stand for?",
-   "a": "Mid-Year Economic and Fiscal Outlook",
+   "q": "By about how much did Nvidia shares jump on the day Jensen Huang was reinstated?",
+   "a": "31%",
    "w": [
-    "Mid-Year Expenditure and Funding Overview",
-    "Ministerial Yearly Economic Forecast",
-    "Mid-Year Estimates of Federal Operations"
+    "8%",
+    "15%",
+    "52%"
    ],
    "alt": [],
-   "f": "It updates the budget forecasts each December.",
+   "f": "It added roughly US$950 billion in value, reported as the biggest one-day gain by any company.",
    "mc": 1,
-   "src": "https://www.abc.net.au/news/2026-11-17/chalmers-says-mid-year-budget-update-to-contain-cuts/107393416"
+   "src": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html"
+  },
+  {
+   "c": "pol",
+   "s": "Politics",
+   "d": 1,
+   "q": "South Australian senator Leah Blyth quit the Liberals to join which party?",
+   "a": "One Nation",
+   "w": [
+    "The Nationals",
+    "Family First",
+    "The Greens"
+   ],
+   "alt": [],
+   "f": "She becomes One Nation's fifth senator and its first from SA.",
+   "mc": 1,
+   "src": "https://www.abc.net.au/news/2026-11-26/leah-blyth-liberal-one-nation-angus-taylor-/107428224"
+  },
+  {
+   "c": "pol",
+   "s": "Politics",
+   "d": 2,
+   "q": "What is the rate of Labor's minimum tax on discretionary trusts, which passed the Senate?",
+   "a": "30%",
+   "w": [
+    "15%",
+    "25%",
+    "47%"
+   ],
+   "alt": [],
+   "f": "It passed after a deal with the Greens that included higher fees for some private jet owners.",
+   "mc": 1,
+   "src": "https://www.abc.net.au/news/2026-11-25/federal-politics-live-blog-parliament-november-25/107422208"
+  },
+  {
+   "c": "pol",
+   "s": "Politics",
+   "d": 2,
+   "q": "Who led Newspoll's 'better prime minister' measure for the first time?",
+   "a": "Angus Taylor",
+   "w": [
+    "Anthony Albanese",
+    "Pauline Hanson",
+    "Matt Canavan"
+   ],
+   "alt": [],
+   "f": "Albanese's net approval fell to a record low of minus 31.",
+   "mc": 1,
+   "src": "https://au.news.yahoo.com/albanese-ratings-plunge-low-newspoll-223324955.html"
+  },
+  {
+   "c": "pol",
+   "s": "Politics",
+   "d": 2,
+   "q": "Who leads the Liberals into Saturday's Victorian state election?",
+   "a": "Jess Wilson",
+   "w": [
+    "Brad Battin",
+    "John Pesutto",
+    "Matthew Guy"
+   ],
+   "alt": [],
+   "f": "A record of more than 4.7 million Victorians are enrolled to vote.",
+   "mc": 1,
+   "src": "https://www.abc.net.au/news/2026-11-25/victoria-election-live-updates-labor-liberals-campaign/107422466"
   },
   {
    "c": "lng",
    "s": "Words",
    "d": 1,
-   "q": "The Trump–Xi–Putin meeting was called a 'trilateral'. How many parties does that mean?",
-   "a": "Three",
+   "q": "Macquarie Dictionary's 2026 Word of the Year, 'pervert glasses', is slang for what?",
+   "a": "Camera-equipped smart glasses",
    "w": [
-    "Two",
-    "Four",
-    "Five"
+    "Mirrored sunglasses",
+    "Novelty X-ray specs",
+    "Opera glasses"
    ],
    "alt": [],
-   "f": "It comes from Latin 'tri-' (three) and 'latus' (side).",
+   "f": "It also won the public People's Choice vote.",
    "mc": 1,
-   "src": "https://www.cnbc.com/2026/11/19/trump-xi-putin-trilateral-meeting-china.html"
-  },
-  {
-   "c": "lng",
-   "s": "Words",
-   "d": 1,
-   "q": "The Leonid meteor shower, which peaked this week, is named after which constellation?",
-   "a": "Leo",
-   "w": [
-    "Lyra",
-    "Orion",
-    "Perseus"
-   ],
-   "alt": [],
-   "f": "Its meteors seem to come from Leo; the shower comes from debris of comet Tempel–Tuttle.",
-   "mc": 1,
-   "src": "https://www.space.com/leonid-meteor-shower"
+   "src": "https://www.euronews.com/2026/11/24/pervert-glasses-named-word-of-the-year-by-macquarie-dictionary"
   },
   {
    "c": "lng",
    "s": "Words",
    "d": 3,
-   "q": "Measles is 'endemic' in the US again. The word comes from Greek meaning what?",
-   "a": "In the people",
+   "q": "What was Macquarie Dictionary's Word of the Year for 2025?",
+   "a": "AI slop",
    "w": [
-    "Against the body",
-    "Upon everyone",
-    "Through the air"
+    "Brain rot",
+    "Doomscrolling",
+    "Rizz"
    ],
    "alt": [],
-   "f": "Greek 'en' (in) plus 'dēmos' (people); 'epidemic' is 'upon the people'.",
+   "f": "'AI slop' describes low-quality content churned out by AI tools.",
    "mc": 1,
-   "src": "https://www.healio.com/news/pediatrics/20261117/us-loses-measles-elimination-status-paho-announces"
+   "src": "https://www.euronews.com/2026/11/24/pervert-glasses-named-word-of-the-year-by-macquarie-dictionary"
+  },
+  {
+   "c": "lng",
+   "s": "Words",
+   "d": 2,
+   "q": "Euclid found a record-breaking quasar. What is 'quasar' short for?",
+   "a": "Quasi-stellar radio source",
+   "w": [
+    "Quantum star array",
+    "Quasi-solar ray",
+    "Quark-star radiation"
+   ],
+   "alt": [],
+   "f": "Quasars are blazing discs around supermassive black holes in young galaxies.",
+   "mc": 1,
+   "src": "https://www.popsci.com/science/oldest-quasar-euclid-telescope/"
+  },
+  {
+   "c": "lng",
+   "s": "Words",
+   "d": 3,
+   "q": "Jared Kushner warned Israel risked becoming a 'pariah state'. 'Pariah' comes from which language?",
+   "a": "Tamil",
+   "w": [
+    "Hindi",
+    "Arabic",
+    "Persian"
+   ],
+   "alt": [],
+   "f": "It comes from 'paraiyar', a caste name linked to the drummers of southern India.",
+   "mc": 1,
+   "src": "https://ynetnews.com/article/hjalan4jxx"
   },
   {
    "c": "lng",
    "s": "Words",
    "d": 1,
-   "q": "In Anthropic's record share listing, what does IPO stand for?",
-   "a": "Initial public offering",
+   "q": "Leah Blyth left her party to join another. What is that called?",
+   "a": "Defecting",
    "w": [
-    "International public offering",
-    "Initial private offering",
-    "Investor purchase order"
+    "Deflecting",
+    "Detracting",
+    "Diffracting"
    ],
    "alt": [],
-   "f": "An IPO is when a company first sells its shares to the public.",
+   "f": "From Latin 'deficere', to desert or fail.",
    "mc": 1,
-   "src": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html"
+   "src": "https://www.abc.net.au/news/2026-11-26/leah-blyth-liberal-one-nation-angus-taylor-/107428224"
   },
   {
    "c": "mat",
    "s": "Maths",
    "d": 1,
-   "q": "The Kangaroos beat New Zealand 32–12 in the World Cup final. What was the winning margin?",
-   "a": "20",
+   "q": "Inflation rose from 4.3% to 4.9%. By how many percentage points?",
+   "a": "0.6",
    "w": [
-    "18",
-    "22",
-    "24"
-   ],
-   "alt": [],
-   "f": "32 − 12 = 20.",
-   "mc": 0,
-   "src": "https://www.nrl.com/news/2026/11/15/kangaroos-stand-tall-to-make-it-a-world-cup-four-peat/"
-  },
-  {
-   "c": "mat",
-   "s": "Maths",
-   "d": 1,
-   "q": "The third-year backpacker visa cap went from 5,000 to 25,000. How many times bigger is it?",
-   "a": "5",
-   "w": [
-    "4",
-    "6",
-    "20"
+    "0.4",
+    "0.5",
+    "0.9"
    ],
    "alt": [
-    "five",
-    "5 times"
+    "0.6%"
    ],
-   "f": "25,000 ÷ 5,000 = 5.",
+   "f": "4.9 − 4.3 = 0.6.",
    "mc": 0,
-   "src": "https://www.thenewdaily.com.au/news/national/2026/11/17/backpacker-visa-rules-reversal"
+   "src": "https://www.abc.net.au/news/2026-11-25/abs-october-cpi-inflation-rises-year-/107424668"
+  },
+  {
+   "c": "mat",
+   "s": "Maths",
+   "d": 1,
+   "q": "The Wallabies beat Wales 29–26. How many points were scored in the match?",
+   "a": "55",
+   "w": [
+    "53",
+    "57",
+    "59"
+   ],
+   "alt": [],
+   "f": "29 + 26 = 55.",
+   "mc": 0,
+   "src": "https://www.rugby.com.au/news/wallabies-silence-rising-wales-with-confidenceboosting-win-in-cardiff-20261121"
   },
   {
    "c": "mat",
    "s": "Maths",
    "d": 2,
-   "q": "Anthropic shares were priced at $83 and opened at $111.50. How many dollars higher was the open?",
-   "a": "28.50",
+   "q": "Electricity rose about 25%. What would a $2,000 annual bill become?",
+   "a": "2500",
    "w": [
-    "27.50",
-    "28.00",
-    "38.50"
+    "2250",
+    "2400",
+    "2750"
    ],
    "alt": [
-    "28.5",
-    "$28.50",
-    "$28.5"
+    "2,500",
+    "$2500",
+    "$2,500"
    ],
-   "f": "111.50 − 83 = 28.50, a jump of about 34%.",
+   "f": "25% of $2,000 is $500, so the new bill is $2,500.",
    "mc": 0,
-   "src": "https://www.npr.org/2026/11/19/nx-s1-6042558/anthropic-ipo-breaks-records-100-billion"
+   "src": "https://www.abc.net.au/news/2026-11-25/abs-october-cpi-inflation-rises-year-/107424668"
   },
   {
    "c": "mat",
    "s": "Maths",
    "d": 3,
-   "q": "Wages rose 1.1% in the September quarter. How many dollars is 1.1% of an $1,800 weekly wage?",
-   "a": "19.80",
+   "q": "Capex rose 12.2% in a quarter. How many billion dollars is 12.2% of $40 billion?",
+   "a": "4.88",
    "w": [
-    "18.00",
-    "19.10",
-    "21.80"
+    "4.08",
+    "4.22",
+    "5.88"
    ],
    "alt": [
-    "19.8",
-    "$19.80",
-    "$19.8"
+    "$4.88",
+    "4.88 billion"
    ],
-   "f": "1% is $18 and 0.1% is $1.80, so $19.80.",
+   "f": "10% is 4, 2% is 0.8 and 0.2% is 0.08, so 4.88.",
    "mc": 0,
-   "src": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/wage-price-index-australia/latest-release"
-  },
-  {
-   "c": "spo",
-   "s": "Sport",
-   "d": 2,
-   "q": "The Kangaroos' win at Suncorp Stadium was their how-manyth straight Rugby League World Cup?",
-   "a": "Fourth",
-   "w": [
-    "Second",
-    "Third",
-    "Fifth"
-   ],
-   "alt": [],
-   "f": "The Jillaroos also won a fourth straight title, beating the Kiwi Ferns 34–10.",
-   "mc": 1,
-   "src": "https://www.nrl.com/news/2026/11/15/kangaroos-stand-tall-to-make-it-a-world-cup-four-peat/"
+   "src": "https://www.abs.gov.au/media-centre/media-releases/data-centre-investment-continues-drive-new-capital-expenditure"
   },
   {
    "c": "spo",
    "s": "Sport",
    "d": 1,
-   "q": "The Wallabies lost 15–12 at Murrayfield to which team?",
-   "a": "Scotland",
+   "q": "Who won Formula 1's Las Vegas Grand Prix?",
+   "a": "Max Verstappen",
    "w": [
-    "Ireland",
-    "Wales",
-    "France"
+    "Lando Norris",
+    "Oscar Piastri",
+    "Kimi Antonelli"
    ],
    "alt": [],
-   "f": "A late Max Jorgensen try wasn't enough; Wales are next on the tour.",
+   "f": "Norris was second, about 0.6 seconds behind, and Piastri third.",
    "mc": 1,
-   "src": "https://www.rugby.com.au/news/scotland-overcome-wallabies-in-murrayfield-armwrestle-20261115"
+   "src": "https://www.planetf1.com/news/2026-las-vegas-grand-prix-race-report"
   },
   {
    "c": "spo",
    "s": "Sport",
    "d": 2,
-   "q": "England clinched their ODI series win over Australia at which ground?",
-   "a": "Bellerive Oval",
+   "q": "Carlos Alcaraz won his first ATP Finals title in Turin by beating whom?",
+   "a": "Alexander Zverev",
    "w": [
-    "Adelaide Oval",
-    "The Gabba",
-    "Perth Stadium"
+    "Jannik Sinner",
+    "Taylor Fritz",
+    "Novak Djokovic"
    ],
    "alt": [],
-   "f": "Ben Duckett's century set up a 97-run win and a 2–1 series result.",
+   "f": "He won the final 6–2, 7–6.",
    "mc": 1,
-   "src": "https://www.skysports.com/cricket/news/13613516/england-cruise-to-odi-series-win-over-australia-as-ben-duckett-scores-century-and-sonny-baker-takes-four-wickets"
+   "src": "https://www.atptour.com/en/news/alcaraz-zverev-nitto-atp-finals-2026-sunday"
   },
   {
    "c": "spo",
    "s": "Sport",
    "d": 3,
-   "q": "Who won golf's DP World Tour Championship in Dubai?",
-   "a": "Tyrrell Hatton",
+   "q": "Whose late penalty sealed the Wallabies' 29–26 win over Wales in Cardiff?",
+   "a": "Carter Gordon",
    "w": [
-    "Rory McIlroy",
-    "Tommy Fleetwood",
-    "Matt Fitzpatrick"
+    "Tom Lynagh",
+    "Noah Lolesio",
+    "James O'Connor"
    ],
    "alt": [],
-   "f": "Runner-up McIlroy still won an eighth Race to Dubai title, equalling Colin Montgomerie.",
+   "f": "The win ended a four-match losing streak in Europe.",
    "mc": 1,
-   "src": "https://www.thenationalnews.com/sport/2026/11/15/tyrrell-hatton-wins-maiden-dp-world-tour-championship/"
+   "src": "https://www.rugby.com.au/news/wallabies-silence-rising-wales-with-confidenceboosting-win-in-cardiff-20261121"
   },
   {
-   "c": "mus",
-   "s": "Music",
-   "d": 1,
-   "q": "Which act won seven ARIA Awards, including Album of the Year?",
-   "a": "Tame Impala",
+   "c": "spo",
+   "s": "Sport",
+   "d": 2,
+   "q": "England's 37–12 win at Twickenham was their biggest winning margin over which team?",
+   "a": "New Zealand",
    "w": [
-    "Genesis Owusu",
-    "DMA'S",
-    "G Flip"
+    "South Africa",
+    "Australia",
+    "Ireland"
    ],
    "alt": [],
-   "f": "Kevin Parker's 'Deadbeat' took Album of the Year at the 40th ARIAs in Sydney.",
+   "f": "The previous record margin against them was 17 points, in 2012.",
    "mc": 1,
-   "src": "https://www.billboard.com/music/awards/tame-impala-dominate-2026-aria-awards-1236384668/"
-  },
-  {
-   "c": "mus",
-   "s": "Music",
-   "d": 3,
-   "q": "Who won the ARIA for Michael Gudinski Breakthrough Artist?",
-   "a": "Ecca Vandal",
-   "w": [
-    "Royel Otis",
-    "Ruel",
-    "Mia Wray"
-   ],
-   "alt": [],
-   "f": "She won four ARIAs on the night.",
-   "mc": 1,
-   "src": "https://www.thenote.com.au/news/2026-aria-award-winners"
+   "src": "https://www.skysports.com/rugby-union/news/13614346/nations-championship-england-37-12-new-zealand-most-complete-performance-under-steve-borthwick-sees-hosts-stay-in-title-hunt"
   },
   {
    "c": "mus",
    "s": "Music",
    "d": 2,
-   "q": "Who set a CMA Awards record with six wins in one night?",
-   "a": "Ella Langley",
+   "q": "Which K-pop group debuted at No. 1 on the Billboard 200 with 'Golden Hour: Part.6'?",
+   "a": "ATEEZ",
    "w": [
-    "Lainey Wilson",
-    "Miranda Lambert",
-    "Kacey Musgraves"
+    "Stray Kids",
+    "Seventeen",
+    "BTS"
    ],
    "alt": [],
-   "f": "Her wins included Entertainer of the Year and Song of the Year for 'Choosin' Texas'.",
+   "f": "It was the group's third US No. 1 album this year.",
    "mc": 1,
-   "src": "https://variety.com/2026/music/news/cma-awards-winners-2026-complete-list-1236952628/"
+   "src": "https://variety.com/2026/music/news/ateez-u2-album-chart-debut-billboard-1236955537/"
+  },
+  {
+   "c": "mus",
+   "s": "Music",
+   "d": 2,
+   "q": "Which royal paid tribute to Molly Meldrum, recalling a 1977 Countdown interview?",
+   "a": "King Charles",
+   "w": [
+    "Princess Anne",
+    "Prince Andrew",
+    "Queen Elizabeth II"
+   ],
+   "alt": [],
+   "f": "Elton John and Kylie Minogue also paid tribute.",
+   "mc": 1,
+   "src": "https://abc.net.au/news/2026-11-24/king-charles-and-elton-john-molly-meldrum-tribute/107419402"
+  },
+  {
+   "c": "mus",
+   "s": "Music",
+   "d": 1,
+   "q": "Which 'Rebel Yell' singer announced Australian tour dates for 2027?",
+   "a": "Billy Idol",
+   "w": [
+    "Rod Stewart",
+    "Bryan Adams",
+    "Jon Bon Jovi"
+   ],
+   "alt": [],
+   "f": "General tickets go on sale on Friday 27 November.",
+   "mc": 1,
+   "src": "https://thelivewire.com.au/2026/11/23/news-billy-idol-announces-australian-tour-dates/"
   },
   {
    "c": "fil",
    "s": "Pop culture",
    "d": 3,
-   "q": "GTA VI's Metacritic score of 99 equals the record held by which game?",
-   "a": "The Legend of Zelda: Ocarina of Time",
+   "q": "'Sunrise on the Reaping' had the biggest Australian opening for a Hunger Games film, beating which one?",
+   "a": "Catching Fire",
    "w": [
-    "Red Dead Redemption 2",
-    "Super Mario Galaxy",
-    "Grand Theft Auto IV"
+    "The Hunger Games",
+    "Mockingjay – Part 1",
+    "The Ballad of Songbirds & Snakes"
    ],
    "alt": [],
-   "f": "The game launched on PS5 and Xbox Series X|S on 19 November.",
+   "f": "It took about A$12.9 million including advance screenings.",
    "mc": 1,
-   "src": "https://www.forbes.com/sites/paultassi/2026/11/18/the-gta-6-metacritic-review-score-is-in-and-ties-an-all-time-record/"
+   "src": "https://www.mi-3.com.au/24-11-2026/sunrise-reaping-delivers-biggest-australian-opening-weekend-hunger-games-history"
   },
   {
    "c": "fil",
    "s": "Pop culture",
    "d": 2,
-   "q": "Johnny Depp had his first US No. 1 opening in eight years with which film?",
-   "a": "Ebenezer",
+   "q": "Take-Two said Grand Theft Auto VI's day-one sales were about how much?",
+   "a": "US$3.8 billion",
    "w": [
-    "Scrooged",
-    "Marley",
-    "Jacob's Ghost"
+    "US$800 million",
+    "US$1.5 billion",
+    "US$10 billion"
    ],
    "alt": [],
-   "f": "It took an estimated US$19 million, ahead of 'The Cat in the Hat'.",
+   "f": "That is almost five times GTA V's first-day haul.",
    "mc": 1,
-   "src": "https://www.wafb.com/2026/11/16/johnny-depp-film-ebenezer-gets-actor-first-no-1-opening-8-years/"
+   "src": "https://www.cnn.com/2026/11/20/media/gta-vi-launch-sales-numbers"
   },
   {
    "c": "fil",
    "s": "Pop culture",
-   "d": 2,
-   "q": "In 'Sunrise on the Reaping', Sydney-born Joseph Zada plays the young version of which Hunger Games character?",
-   "a": "Haymitch",
+   "d": 3,
+   "q": "'Carême' won Best Drama at the International Emmys. Which country is it from?",
+   "a": "France",
    "w": [
-    "Peeta",
-    "Finnick",
-    "Snow"
+    "Spain",
+    "Italy",
+    "Belgium"
    ],
    "alt": [],
-   "f": "Woody Harrelson played the older Haymitch in the earlier films.",
+   "f": "Argentina's 'División Palermo' won Best Comedy.",
    "mc": 1,
-   "src": "https://au.variety.com/2026/film/features/joseph-zada-interview-hunger-games-indigenous-ancestry-42659/"
+   "src": "https://www.hollywoodreporter.com/tv/tv-news/2026-international-emmys-winners-list-1236761237/"
   }
  ]
 }
