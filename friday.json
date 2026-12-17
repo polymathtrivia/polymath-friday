@@ -1,817 +1,815 @@
 {
- "edition": "2026-12-11",
+ "edition": "2026-12-18",
  "title": "Friday 50",
- "week": "5 – 11 December 2026",
+ "week": "12 – 18 December 2026",
  "questions": [
   {
    "c": "news",
    "s": "World news",
-   "d": 2,
-   "q": "The AfD's Ulrich Siegmund became the first far-right leader of a German state since WWII. Which state?",
-   "a": "Saxony-Anhalt",
+   "d": 1,
+   "q": "Which country was the only G20 member not to sign the summit's 'Doral Declaration'?",
+   "a": "Brazil",
    "w": [
-    "Thuringia",
-    "Saxony",
-    "Brandenburg"
+    "China",
+    "India",
+    "South Africa"
    ],
    "alt": [],
-   "f": "He was elected in a second secret ballot after falling one vote short in the first.",
+   "f": "Lula said the summit ignored climate change for the first time in 18 years.",
    "mc": 1,
-   "src": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"
+   "src": "https://scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight"
   },
   {
    "c": "news",
    "s": "World news",
    "d": 1,
-   "q": "Gadi Eisenkot told Israel's president he had formed a government, setting up the exit of which long-serving PM?",
-   "a": "Benjamin Netanyahu",
+   "q": "The G20 leaders' summit was held at a Trump-owned golf resort near which US city?",
+   "a": "Miami",
    "w": [
-    "Naftali Bennett",
-    "Yair Lapid",
-    "Ehud Olmert"
+    "Palm Beach",
+    "Orlando",
+    "Las Vegas"
    ],
    "alt": [],
-   "f": "He told President Herzog hours before his mandate to form a government expired.",
+   "f": "The Doral resort hosted leaders on 14 and 15 December.",
    "mc": 1,
-   "src": "https://www.timesofisrael.com/liveblog_entry/eisenkot-tells-herzog-he-has-formed-a-government-paving-way-for-netanyahus-ouster/"
+   "src": "https://en.mercopress.com/2026/12/15/brazil-refuses-to-sign-g20-doral-declaration-as-lula-says-summit-ignored-climate"
   },
   {
    "c": "news",
    "s": "World news",
    "d": 2,
-   "q": "A Houthi drone struck the Al Faisaliah Tower, Saudi Arabia's first skyscraper, in which city?",
-   "a": "Riyadh",
+   "q": "Russia and Ukraine began their largest prisoner swap of the war on the border of which country?",
+   "a": "Belarus",
    "w": [
-    "Jeddah",
-    "Dammam",
-    "Mecca"
+    "Poland",
+    "Turkey",
+    "Moldova"
    ],
    "alt": [],
-   "f": "The Houthis had named the building a day earlier; no injuries were reported.",
+   "f": "US envoys watched the exchange, which grew out of talks in Abu Dhabi in November.",
    "mc": 1,
-   "src": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
-  },
-  {
-   "c": "news",
-   "s": "World news",
-   "d": 1,
-   "q": "The Nobel Peace Prize was presented on 10 December in which city?",
-   "a": "Oslo",
-   "w": [
-    "Stockholm",
-    "Copenhagen",
-    "Geneva"
-   ],
-   "alt": [],
-   "f": "The other Nobel prizes are presented in Stockholm on the same day, the anniversary of Alfred Nobel's death.",
-   "mc": 1,
-   "src": "https://www.nobelprize.org/ceremonies/nobel-prize-award-ceremony-2026/"
+   "src": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
   },
   {
    "c": "news",
    "s": "World news",
    "d": 3,
-   "q": "Barrick suspended work at the Reko Diq copper-gold mine after a deadly attack. In which country is it?",
-   "a": "Pakistan",
+   "q": "Rebeca Grynspan, front-runner to be the next UN Secretary-General, is from which country?",
+   "a": "Costa Rica",
    "w": [
-    "Afghanistan",
-    "Iran",
-    "Tajikistan"
+    "Chile",
+    "Panama",
+    "Uruguay"
    ],
    "alt": [],
-   "f": "The mine is in Balochistan province; an Australian was among those killed.",
+   "f": "A record 11th Security Council straw poll still produced no winner, with Guterres's term ending on 31 December.",
    "mc": 1,
-   "src": "https://www.al-monitor.com/originals/2026/12/pakistan-says-more-three-dozen-terrorists-killed-after-barrick-mine-attack"
+   "src": "https://www.securitycouncilreport.org/whatsinblue/2026/12/eleventh-security-council-straw-poll-on-un-secretary-general-candidates.php"
   },
   {
    "c": "news",
    "s": "World news",
    "d": 2,
-   "q": "North Korea fired short-range ballistic missiles on two days running. One flew more than how far?",
-   "a": "870 km",
+   "q": "A deadly blast at the Prva Iskra explosives factory happened near which European capital?",
+   "a": "Belgrade",
    "w": [
-    "270 km",
-    "1,870 km",
-    "3,870 km"
+    "Bucharest",
+    "Sofia",
+    "Zagreb"
    ],
    "alt": [],
-   "f": "The launches on 9 and 10 December came days after Kim Jong Un's visit to China.",
+   "f": "Serbia declared three days of national mourning.",
    "mc": 1,
-   "src": "https://www.koreajoongangdaily.com/korea/jcs-confirms-that-north-korea-fired-ballistic-missile-toward-east-sea/13014798"
+   "src": "https://www.manufacturing.net/operations/news/22979998/serbian-explosives-factory-blast-kills-14-injures-1770"
+  },
+  {
+   "c": "news",
+   "s": "World news",
+   "d": 3,
+   "q": "A deadly earthquake struck Baiyin in which Chinese province?",
+   "a": "Gansu",
+   "w": [
+    "Sichuan",
+    "Yunnan",
+    "Qinghai"
+   ],
+   "alt": [],
+   "f": "Rescuers worked in freezing weather; homes in neighbouring Ningxia were also hit.",
+   "mc": 1,
+   "src": "https://gvwire.com/2026/12/14/earthquake-in-northwest-china-kills-at-least-62-damages-thousands-of-houses/"
   },
   {
    "c": "news",
    "s": "World news",
    "d": 2,
-   "q": "WHO chief Tedros briefed the UN Security Council on an Ebola outbreak in which country?",
-   "a": "Democratic Republic of the Congo",
+   "q": "The US stopgap funding bill Trump signed to avoid a shutdown keeps the government running until when?",
+   "a": "19 March",
    "w": [
-    "Uganda",
-    "Sierra Leone",
-    "South Sudan"
+    "31 January",
+    "30 June",
+    "30 September"
    ],
    "alt": [],
-   "f": "WHO says violence is making the outbreak very hard to contain.",
+   "f": "The Senate passed it just before the deadline and Trump signed it on 12 December.",
    "mc": 1,
-   "src": "https://www.who.int/emergencies/situations/ebola-outbreak---drc-2026"
-  },
-  {
-   "c": "news",
-   "s": "Australia",
-   "d": 1,
-   "q": "Which organisation said data on about 5 million customers was accessed in a cyber breach?",
-   "a": "Australia Post",
-   "w": [
-    "Telstra",
-    "Medibank",
-    "Qantas"
-   ],
-   "alt": [],
-   "f": "Details of about 335,000 current and former staff were also exposed; no banking data was taken.",
-   "mc": 1,
-   "src": "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284"
-  },
-  {
-   "c": "news",
-   "s": "Australia",
-   "d": 2,
-   "q": "NAB's online banking went down after what kind of cyber attack?",
-   "a": "A DDoS attack",
-   "w": [
-    "Ransomware",
-    "A phishing scam",
-    "A SIM-swap attack"
-   ],
-   "alt": [],
-   "f": "NAB said no customer data was compromised and services returned that evening.",
-   "mc": 1,
-   "src": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
+   "src": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown"
   },
   {
    "c": "news",
    "s": "Australia",
    "d": 1,
-   "q": "Woolworths shut down online shopping after a second cyber incident. Which other retailer in its group was also shut?",
-   "a": "BIG W",
+   "q": "At the Bondi anniversary event, Amy Shark sang 'Never Tear Us Apart' by which band?",
+   "a": "INXS",
    "w": [
-    "Kmart",
-    "Target",
-    "Officeworks"
+    "Midnight Oil",
+    "Crowded House",
+    "Cold Chisel"
    ],
    "alt": [],
-   "f": "Everyday Rewards and Milkrun were also suspended, while stores kept trading.",
+   "f": "A national minute's silence was held at 6:42pm on 14 December.",
    "mc": 1,
-   "src": "https://bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach"
+   "src": "https://www.sbs.com.au/news/live-blog/bondi-beach-terror-attack-anniversary-wrap/vndiijm5e"
   },
   {
    "c": "news",
    "s": "Australia",
    "d": 2,
-   "q": "A severe heatwave warning in Queensland covered the Gulf Country, the Darling Downs and which other region?",
-   "a": "Channel Country",
+   "q": "Which outback Queensland town reached 47.4°C on 13 December?",
+   "a": "Birdsville",
    "w": [
-    "Wide Bay",
-    "Whitsundays",
-    "Sunshine Coast"
+    "Longreach",
+    "Mount Isa",
+    "Winton"
    ],
    "alt": [],
-   "f": "Remote western areas were forecast to reach about 45°C.",
+   "f": "That was about 8°C above its December average.",
    "mc": 1,
-   "src": "https://www.abc.net.au/news/2026-12-06/heatwave-warning-temperatures-set-soar-across-queensland/107466046"
+   "src": "https://www.abc.net.au/news/2026-12-14/queensland-heatwave-conditions-continue-until-wednesday/107493886"
+  },
+  {
+   "c": "news",
+   "s": "Australia",
+   "d": 2,
+   "q": "Police found about 400kg of cocaine hidden in a ship's walls off which Queensland port?",
+   "a": "Gladstone",
+   "w": [
+    "Townsville",
+    "Mackay",
+    "Bundaberg"
+   ],
+   "alt": [],
+   "f": "Three people were charged after a joint AFP and Queensland police operation.",
+   "mc": 1,
+   "src": "https://www.abc.net.au/news/2026-12-16/qld-afp-400kg-cocaine-bust-gladstone/107506094"
   },
   {
    "c": "news",
    "s": "Australia",
    "d": 3,
-   "q": "The planned 63,000-seat Brisbane 2032 stadium is to be built in which park?",
-   "a": "Victoria Park",
+   "q": "Queensland's Department of Justice data breach began with phishing calls on which platform?",
+   "a": "Microsoft Teams",
    "w": [
-    "Roma Street Parkland",
-    "New Farm Park",
-    "Mount Coot-tha"
+    "Zoom",
+    "WhatsApp",
+    "Slack"
    ],
    "alt": [],
-   "f": "The Premier would not commit to revealing each venue's cost before the 2028 election.",
+   "f": "Someone posing as IT support contacted staff; about 11,300 documents were accessed.",
    "mc": 1,
-   "src": "https://www.abc.net.au/news/2026-12-07/olympic-venues-brisbane-2032-cost/107470006"
+   "src": "https://www.cyberdaily.au/security/14572-hacked-queensland-s-department-of-justice-becomes-latest-cyber-attack-victim"
   },
   {
    "c": "news",
    "s": "Australia",
-   "d": 3,
-   "q": "Which city's council renewed its push to change the date of Australia Day, on the Lord Mayor's casting vote?",
-   "a": "Melbourne",
+   "d": 1,
+   "q": "Which department store, already in receivership, said it was also hit by a cyberattack?",
+   "a": "David Jones",
    "w": [
-    "Sydney",
-    "Hobart",
-    "Fremantle"
+    "Myer",
+    "Harris Scarfe",
+    "Kmart"
    ],
    "alt": [],
-   "f": "Lord Mayor Nick Reece broke a deadlock; the state government criticised the move.",
+   "f": "No card data was taken; 19 of its 38 stores are closing by 30 December.",
    "mc": 1,
-   "src": "https://thenightly.com.au/politics/liberals-focus-on-culture-wars-in-new-aus-day-fight-c-23272848"
+   "src": "https://www.itnews.com.au/news/david-jones-customer-information-system-breached-631063"
+  },
+  {
+   "c": "news",
+   "s": "Australia",
+   "d": 1,
+   "q": "Woolworths says online shopping won't come back until when?",
+   "a": "2027",
+   "w": [
+    "Christmas Eve",
+    "Boxing Day",
+    "New Year's Eve"
+   ],
+   "alt": [],
+   "f": "CEO Amanda Bardwell said full recovery could take many months.",
+   "mc": 1,
+   "src": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176"
+  },
+  {
+   "c": "news",
+   "s": "Business",
+   "d": 2,
+   "q": "Woolworths said cyber attacks cost it about how much in sales from 8 to 13 December?",
+   "a": "A$180 million",
+   "w": [
+    "A$18 million",
+    "A$80 million",
+    "A$1.8 billion"
+   ],
+   "alt": [],
+   "f": "About A$140 million of that was in its Australian Food business.",
+   "mc": 1,
+   "src": "https://www.sbs.com.au/news/article/woolworths-cyberattack-180-million-lost-sales-online-shutdown/11fs4yysg"
+  },
+  {
+   "c": "news",
+   "s": "Business",
+   "d": 3,
+   "q": "BP agreed to sell its UK North Sea business to which company?",
+   "a": "Serica Energy",
+   "w": [
+    "Shell",
+    "Harbour Energy",
+    "EnQuest"
+   ],
+   "alt": [],
+   "f": "The deal, worth up to US$3.6 billion, ends more than 60 years of BP production there.",
+   "mc": 1,
+   "src": "https://www.itv.com/news/2026-12-14/bp-to-sell-north-sea-business-for-up-to-27bn-to-serica"
+  },
+  {
+   "c": "news",
+   "s": "Business",
+   "d": 3,
+   "q": "Founder Wes Maas offered to take which ASX-listed company private?",
+   "a": "Maas Group",
+   "w": [
+    "Seven Group",
+    "Lendlease",
+    "Qube"
+   ],
+   "alt": [],
+   "f": "The A$4.25-a-share offer was a 26.5% premium.",
+   "mc": 1,
+   "src": "https://www.fool.com.au/2026/12/14/wes-maas-wants-to-buy-back-his-own-company-is-he-offering-enough/"
   },
   {
    "c": "news",
    "s": "Business",
    "d": 1,
-   "q": "At its last meeting of 2026, what did the Reserve Bank do with the cash rate?",
-   "a": "Held it at 4.85%",
+   "q": "Cotality says Australia's housing market lost about how much value in the year to November?",
+   "a": "$500 billion",
    "w": [
-    "Raised it to 5.10%",
-    "Cut it to 4.60%",
-    "Raised it to 4.95%"
+    "$50 billion",
+    "$5 billion",
+    "$5 trillion"
    ],
    "alt": [],
-   "f": "The decision was unanimous; the rate is the highest since 2008.",
+   "f": "Total residential value is now about $11.7 trillion.",
    "mc": 1,
-   "src": "https://www.sbs.com.au/news/live-blog/rba-december-2026-interest-rates-decision-live/68mnpoxct"
+   "src": "https://www.thenewdaily.com.au/finance/finance-news/2026/12/16/home-values-plunge-500-billion"
   },
   {
    "c": "news",
    "s": "Business",
    "d": 2,
-   "q": "Gold Fields withdrew its takeover bid for which miner after the board rejected it?",
-   "a": "Northern Star",
+   "q": "The Australian dollar fell to its lowest level in more than a year. Roughly how many US cents was it worth?",
+   "a": "64",
    "w": [
-    "Evolution Mining",
-    "Newcrest",
-    "Ramelius Resources"
+    "54",
+    "74",
+    "84"
    ],
    "alt": [],
-   "f": "Northern Star shares fell about 9% the next day.",
+   "f": "It recovered slightly after the November jobs figures.",
    "mc": 1,
-   "src": "https://www.northernminer.com/regulatory-issues/gold-fields-drops-26b-bid-for-australias-top-gold-miner/1003898824/"
-  },
-  {
-   "c": "news",
-   "s": "Business",
-   "d": 3,
-   "q": "Samsung agreed to its biggest-ever takeover, of Modexus. What does Modexus mainly make?",
-   "a": "Data-centre cooling and HVAC equipment",
-   "w": [
-    "Memory chips",
-    "Smartphone cameras",
-    "Electric-car batteries"
-   ],
-   "alt": [],
-   "f": "The deal is worth about US$14.5 billion, beating Samsung's US$8 billion Harman purchase.",
-   "mc": 1,
-   "src": "https://www.sec.gov/Archives/edgar/data/0000067347/000110465926135799/tm2631533d1_ex99-1.htm"
-  },
-  {
-   "c": "news",
-   "s": "Business",
-   "d": 3,
-   "q": "The US Federal Reserve raised its target range by a quarter of a point. What is the new range?",
-   "a": "4.00–4.25%",
-   "w": [
-    "3.50–3.75%",
-    "3.75–4.00%",
-    "4.25–4.50%"
-   ],
-   "alt": [],
-   "f": "It was the Fed's second rise of 2026, despite calls from the White House for cuts.",
-   "mc": 1,
-   "src": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
-  },
-  {
-   "c": "news",
-   "s": "Business",
-   "d": 2,
-   "q": "Treasurer Jim Chalmers' mid-year budget update is better known by which acronym?",
-   "a": "MYEFO",
-   "w": [
-    "PEFO",
-    "ROGS",
-    "FBT"
-   ],
-   "alt": [],
-   "f": "It was due on Friday with about $13.2 billion in net savings over four years.",
-   "mc": 1,
-   "src": "https://www.abc.net.au/news/2026-12-10/myefo-update-to-confirm-net-savings/107486114"
+   "src": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
   },
   {
    "c": "news",
    "s": "Science",
    "d": 2,
-   "q": "NASA released the first images from a new space telescope named after its first chief astronomer. Who?",
-   "a": "Nancy Grace Roman",
+   "q": "The first new US land mammal described in 88 years is a tiny what?",
+   "a": "Shrew",
    "w": [
-    "Vera Rubin",
-    "Henrietta Leavitt",
-    "Annie Jump Cannon"
+    "Bat",
+    "Vole",
+    "Mole"
    ],
    "alt": [],
-   "f": "Its 300-megapixel camera sees an area about 100 times wider than Hubble's.",
+   "f": "It lives in Colorado's San Juan Mountains and weighs about as much as a coin.",
    "mc": 1,
-   "src": "https://nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope"
+   "src": "https://www.axios.com/local/boulder/2026/12/15/new-shrew-species-colorado-mammal-discovery"
   },
   {
    "c": "news",
-   "s": "Science",
+   "s": "Health",
    "d": 3,
-   "q": "A new study argues fossils of which dinosaur actually belong to four different species?",
-   "a": "Velociraptor",
+   "q": "The FDA approved the first treatment for severe cases of which autoimmune disease?",
+   "a": "Sjögren's disease",
    "w": [
-    "Triceratops",
-    "Stegosaurus",
-    "Tyrannosaurus"
+    "Lupus",
+    "Crohn's disease",
+    "Psoriasis"
    ],
    "alt": [],
-   "f": "One of them is named as a new genus, Pterolestes; the fossils come from the Gobi Desert.",
+   "f": "Novartis's drug is injected once every four weeks.",
    "mc": 1,
-   "src": "https://www.amnh.org/about/press-center/velociraptor-species-multiple"
+   "src": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition"
   },
   {
    "c": "news",
    "s": "Tech",
-   "d": 1,
-   "q": "Apple opened its first European Developer Center in which city?",
-   "a": "Berlin",
+   "d": 2,
+   "q": "OpenAI's leaders urged the US to create what?",
+   "a": "A federal AI oversight agency",
    "w": [
-    "Munich",
-    "Paris",
-    "Dublin"
+    "A national AI lottery",
+    "A ban on AI chatbots",
+    "A tax on AI users"
    ],
    "alt": [],
-   "f": "It joins centres in Cupertino, Shanghai, Bengaluru and Singapore.",
+   "f": "They also suggested a companion international body.",
    "mc": 1,
-   "src": "https://9to5mac.com/2026/12/08/apple-opens-first-european-developer-center-with-research-facility-to-follow/"
+   "src": "https://www.itv.com/news/2026-12-15/openai-leaders-push-for-new-us-agency-to-regulate-ai"
   },
   {
    "c": "news",
-   "s": "Science",
-   "d": 3,
-   "q": "Physics laureate Francis Halzen received his Nobel for the IceCube observatory. Where is IceCube?",
-   "a": "The South Pole",
+   "s": "Health",
+   "d": 2,
+   "q": "AstraZeneca agreed to buy Rhythm Pharmaceuticals, maker of drugs for rare forms of which condition?",
+   "a": "Obesity",
    "w": [
-    "Greenland",
-    "Iceland",
-    "The Swiss Alps"
+    "Diabetes",
+    "Asthma",
+    "Epilepsy"
    ],
    "alt": [],
-   "f": "It uses a cubic kilometre of Antarctic ice to detect neutrinos from space.",
+   "f": "At about US$10.1 billion upfront, it is AstraZeneca's biggest deal since Alexion.",
    "mc": 1,
-   "src": "https://www.opb.org/article/2026/10/06/francis-halzen-wins-nobel-prize-in-physics-for-work-on-high-energy-neutrinos/"
+   "src": "https://www.statnews.com/2026/12/15/astrazeneca-acquires-rhythm-pharmaceuticals-obesity-imcivree/"
   },
   {
    "c": "news",
    "s": "Stats",
    "d": 2,
-   "q": "How many times did the RBA raise the cash rate during 2026?",
-   "a": "5",
+   "q": "How many students received their NSW HSC this year, roughly?",
+   "a": "72,800",
    "w": [
-    "2",
-    "3",
-    "7"
+    "52,800",
+    "92,800",
+    "112,800"
    ],
    "alt": [],
-   "f": "The rises came in February, March, May, September and November.",
+   "f": "Another 10,687 completed at least one HSC course.",
    "mc": 1,
-   "src": "https://www.sbs.com.au/news/live-blog/rba-december-2026-interest-rates-decision-live/68mnpoxct"
-  },
-  {
-   "c": "news",
-   "s": "Stats",
-   "d": 3,
-   "q": "US annual inflation for November was what?",
-   "a": "3.7%",
-   "w": [
-    "2.7%",
-    "4.7%",
-    "1.9%"
-   ],
-   "alt": [],
-   "f": "Prices actually fell 0.1% in the month, helped by cheaper petrol.",
-   "mc": 1,
-   "src": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
-  },
-  {
-   "c": "news",
-   "s": "Stats",
-   "d": 3,
-   "q": "China's trade surplus for November was about how much?",
-   "a": "US$117.5 billion",
-   "w": [
-    "US$47.5 billion",
-    "US$77.5 billion",
-    "US$157.5 billion"
-   ],
-   "alt": [],
-   "f": "Exports to the US jumped by about 40%.",
-   "mc": 1,
-   "src": "https://scmp.com/economy/china-economy/article/3377216/china-exports-jump-302-imports-surge-418-november-trade-surplus-nears-record"
+   "src": "https://thenightly.com.au/australia/nsw/hsc-results-2026-tops-students-revealed-as-year-12-results-released-c-23304426"
   },
   {
    "c": "news",
    "s": "Stats",
    "d": 2,
-   "q": "One mosaic from the Roman telescope of the Milky Way's core shows about how many stars?",
-   "a": "300 million",
+   "q": "By what percentage did Australia's total housing value fall in the year to November?",
+   "a": "5.8%",
    "w": [
-    "3 million",
-    "30 million",
-    "3 billion"
+    "1.8%",
+    "3.8%",
+    "9.8%"
    ],
    "alt": [],
-   "f": "Science operations begin in January 2027.",
+   "f": "Housing makes up 55.8% of household wealth.",
    "mc": 1,
-   "src": "https://nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope"
+   "src": "https://www.thenewdaily.com.au/finance/finance-news/2026/12/16/home-values-plunge-500-billion"
+  },
+  {
+   "c": "news",
+   "s": "Stats",
+   "d": 3,
+   "q": "Queensland says stamp duty will come in how far below forecast this financial year?",
+   "a": "$2.5 billion",
+   "w": [
+    "$250 million",
+    "$1 billion",
+    "$5 billion"
+   ],
+   "alt": [],
+   "f": "Higher coal royalties covered less than half of the gap.",
+   "mc": 1,
+   "src": "https://statements.qld.gov.au/statements/106654"
   },
   {
    "c": "news",
    "s": "Stats",
    "d": 1,
-   "q": "How many Golden Globe nominations did 'The Odyssey' receive, equalling the record?",
-   "a": "9",
+   "q": "How many prisoners did each side release on the first day of the Russia–Ukraine swap?",
+   "a": "500",
    "w": [
+    "50",
+    "150",
+    "1,500"
+   ],
+   "alt": [],
+   "f": "About 500 more were exchanged each way the next day.",
+   "mc": 1,
+   "src": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
+  },
+  {
+   "c": "news",
+   "s": "Stats",
+   "d": 3,
+   "q": "How many awards did Grand Theft Auto VI win at The Game Awards, a record?",
+   "a": "8",
+   "w": [
+    "5",
     "6",
-    "7",
-    "11"
+    "10"
    ],
    "alt": [],
-   "f": "It shares the record with 'Barbie', 'Cabaret' and 'One Battle After Another'.",
+   "f": "It lost only Best Art Direction.",
    "mc": 1,
-   "src": "https://au.variety.com/2026/film/news/golden-globes-nominations-2027-the-odyssey-beef-43338/"
+   "src": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners/"
   },
   {
    "c": "pol",
    "s": "Politics",
    "d": 1,
-   "q": "On ABC's Insiders, Anthony Albanese confirmed he will contest which federal election?",
-   "a": "2028",
-   "w": [
-    "2027",
-    "2029",
-    "2030"
-   ],
-   "alt": [],
-   "f": "He also ruled out a reshuffle.",
-   "mc": 1,
-   "src": "https://abc.net.au/news/2026-12-06/prime-minister-anthony-albanese-to-contest-2028-election/107467048"
-  },
-  {
-   "c": "pol",
-   "s": "Politics",
-   "d": 3,
-   "q": "Labor MP Gordon Reid broke ranks to back a gas export tax. Which seat does he hold?",
-   "a": "Robertson",
-   "w": [
-    "Dobell",
-    "Paterson",
-    "Shortland"
-   ],
-   "alt": [],
-   "f": "The seat covers part of the NSW Central Coast.",
-   "mc": 1,
-   "src": "https://www.abc.net.au/news/2026-12-10/gas-tax-pressure-labor-mp-breaks-ranks/107480540"
-  },
-  {
-   "c": "pol",
-   "s": "Politics",
-   "d": 2,
-   "q": "Independent senator David Pocock has proposed a gas export tax at what rate?",
+   "q": "Newspoll put Labor's primary vote at a record low. What was it?",
    "a": "25%",
    "w": [
-    "10%",
-    "15%",
-    "40%"
+    "29%",
+    "31%",
+    "35%"
    ],
    "alt": [],
-   "f": "The government says its gas reservation scheme will lower domestic prices.",
+   "f": "The Coalition and One Nation were both on 26%.",
    "mc": 1,
-   "src": "https://www.abc.net.au/news/2026-12-10/gas-tax-pressure-labor-mp-breaks-ranks/107480540"
+   "src": "https://www.indailysa.com.au/news/just-in/2026/12/14/labor-hits-historic-newspoll-low-as-coalition-rallies"
+  },
+  {
+   "c": "pol",
+   "s": "Politics",
+   "d": 3,
+   "q": "Labor's previous Newspoll low of 26% came under which prime minister?",
+   "a": "Julia Gillard",
+   "w": [
+    "Kevin Rudd",
+    "Paul Keating",
+    "Bob Hawke"
+   ],
+   "alt": [],
+   "f": "That result was in September 2011.",
+   "mc": 1,
+   "src": "https://www.indailysa.com.au/news/just-in/2026/12/14/labor-hits-historic-newspoll-low-as-coalition-rallies"
   },
   {
    "c": "pol",
    "s": "Politics",
    "d": 2,
-   "q": "Victoria plans a new offence for crimes causing the loss of an unborn baby, modelled on which NSW law?",
-   "a": "Zoe's Law",
+   "q": "Which Queensland Treasurer handed down the state's mid-year budget update?",
+   "a": "David Janetzki",
    "w": [
-    "Ella's Law",
-    "Rosie's Law",
-    "Grace's Law"
+    "Jarrod Bleijie",
+    "Cameron Dick",
+    "Tim Mander"
    ],
    "alt": [],
-   "f": "The Law Reform Commission has been asked to draft it, with a bill due in early 2027.",
+   "f": "He blamed federal tax changes for falling stamp duty.",
    "mc": 1,
-   "src": "https://www.abc.net.au/news/2026-12-08/victoria-to-pursue-specific-offence-for-crimes-unborn-babies/107473862"
+   "src": "https://statements.qld.gov.au/statements/106654"
+  },
+  {
+   "c": "pol",
+   "s": "Politics",
+   "d": 2,
+   "q": "Victoria's parliament returns on 21 December mainly to pass laws on what?",
+   "a": "Bail and sentencing",
+   "w": [
+    "Daylight saving",
+    "Poker machines",
+    "Voluntary voting"
+   ],
+   "alt": [],
+   "f": "The new Wilson government took office after the November election.",
+   "mc": 1,
+   "src": "https://www.abc.net.au/news/2026-12-09/victorian-government-royal-commission-changes/107478270"
   },
   {
    "c": "lng",
    "s": "Words",
    "d": 2,
-   "q": "In the NAB attack, what does the first 'D' in DDoS stand for?",
-   "a": "Distributed",
+   "q": "The UN held a 'straw poll' for Secretary-General. What is a straw poll?",
+   "a": "An unofficial vote to test opinion",
    "w": [
-    "Digital",
-    "Direct",
-    "Delayed"
+    "A final binding vote",
+    "A secret vote of no confidence",
+    "A vote by post"
    ],
    "alt": [],
-   "f": "The full term is distributed denial-of-service: floods of traffic overwhelm a site.",
+   "f": "Candidates are marked 'encourage', 'discourage' or 'no opinion'.",
    "mc": 1,
-   "src": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
+   "src": "https://www.securitycouncilreport.org/whatsinblue/2026/12/eleventh-security-council-straw-poll-on-un-secretary-general-candidates.php"
+  },
+  {
+   "c": "lng",
+   "s": "Words",
+   "d": 1,
+   "q": "Congress passed a 'stopgap' bill. What does stopgap mean?",
+   "a": "A temporary fix",
+   "w": [
+    "A permanent law",
+    "A total ban",
+    "A cost cut"
+   ],
+   "alt": [],
+   "f": "The bill only funds the government until March.",
+   "mc": 1,
+   "src": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown"
+  },
+  {
+   "c": "lng",
+   "s": "Words",
+   "d": 2,
+   "q": "The new shrew's name comes from the Ute word 'miipuvuchi'. What does it mean?",
+   "a": "Tiny",
+   "w": [
+    "Fast",
+    "Hidden",
+    "Mountain"
+   ],
+   "alt": [],
+   "f": "It honours the Indigenous people with ties to the region.",
+   "mc": 1,
+   "src": "https://www.axios.com/local/boulder/2026/12/15/new-shrew-species-colorado-mammal-discovery"
   },
   {
    "c": "lng",
    "s": "Words",
    "d": 3,
-   "q": "The Roman telescope used a coronagraph. What does a coronagraph do?",
-   "a": "Blocks a star's light to see faint objects nearby",
+   "q": "Rescuers worked at the Chinakuri colliery in India. What is a colliery?",
+   "a": "A coal mine",
    "w": [
-    "Measures a planet's temperature",
-    "Records radio signals",
-    "Splits light into a spectrum"
+    "A quarry",
+    "A steelworks",
+    "A power station"
    ],
    "alt": [],
-   "f": "It blocked more than 99.9999% of the light of the star Beta Carinae.",
+   "f": "It comes from 'coal', with the old spelling 'collier' for a coal miner.",
    "mc": 1,
-   "src": "https://nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope"
+   "src": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast"
   },
   {
    "c": "lng",
    "s": "Words",
    "d": 1,
-   "q": "Several firms were hit through phishing. 'Phishing' is a play on which ordinary word?",
-   "a": "Fishing",
+   "q": "David Jones is 'in receivership'. Who runs a company in receivership?",
+   "a": "Receivers appointed for its lenders",
    "w": [
-    "Fixing",
-    "Finishing",
-    "Fishmonger"
+    "Its shareholders",
+    "Its staff union",
+    "The government"
    ],
    "alt": [],
-   "f": "Scammers 'fish' for passwords with bait messages.",
+   "f": "Receivers try to sell assets to repay secured creditors.",
    "mc": 1,
-   "src": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
-  },
-  {
-   "c": "lng",
-   "s": "Words",
-   "d": 2,
-   "q": "The name 'Velociraptor' comes from Latin. What does it roughly mean?",
-   "a": "Swift thief",
-   "w": [
-    "Terrible lizard",
-    "Feathered hunter",
-    "Three-horned face"
-   ],
-   "alt": [],
-   "f": "'Velox' means swift and 'raptor' means robber or thief.",
-   "mc": 1,
-   "src": "https://www.amnh.org/about/press-center/velociraptor-species-multiple"
-  },
-  {
-   "c": "lng",
-   "s": "Words",
-   "d": 1,
-   "q": "Siegmund now holds the title of a German state premier. What is it?",
-   "a": "Minister-president",
-   "w": [
-    "Chancellor",
-    "Burgomaster",
-    "Landrat"
-   ],
-   "alt": [],
-   "f": "Germany's 16 states each have their own minister-president or mayor.",
-   "mc": 1,
-   "src": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"
+   "src": "https://www.indailysa.com.au/news/business/2026/12/15/david-jones-the-latest-business-to-be-hit-with-cyberattack"
   },
   {
    "c": "mat",
    "s": "Maths",
    "d": 2,
-   "q": "The ASX 200 closed at 9,135.8, then fell 51.4 points the next day. Where did it close?",
-   "a": "9084.4",
+   "q": "Woolworths lost about $180 million in sales over 6 days. How many million dollars is that per day?",
+   "a": "30",
    "w": [
-    "9074.4",
-    "9094.4",
-    "9187.2"
+    "18",
+    "25",
+    "36"
    ],
    "alt": [
-    "9,084.4"
+    "$30",
+    "30 million",
+    "$30 million"
    ],
-   "f": "9,135.8 − 51.4 = 9,084.4.",
+   "f": "180 ÷ 6 = 30.",
    "mc": 0,
-   "src": "https://www.marketindex.com.au/news/evening-wrap-asx-200-slumps-as-nst-takeover-bid-pulled-wow-cyber-woes-continue"
+   "src": "https://www.sbs.com.au/news/article/woolworths-cyberattack-180-million-lost-sales-online-shutdown/11fs4yysg"
   },
   {
    "c": "mat",
    "s": "Maths",
    "d": 2,
-   "q": "The RBA cash rate is 4.85% after five rises of 0.25 points. What was it at the start of 2026?",
-   "a": "3.6",
+   "q": "The ASX 200 closed at 8,838.3, then fell 116.5 points. Where did it close?",
+   "a": "8721.8",
    "w": [
-    "3.35",
-    "3.85",
-    "4.6"
+    "8711.8",
+    "8722.8",
+    "8954.8"
    ],
    "alt": [
-    "3.60",
-    "3.6%",
-    "3.60%"
+    "8,721.8"
    ],
-   "f": "5 × 0.25 = 1.25, and 4.85 − 1.25 = 3.60.",
+   "f": "8,838.3 − 116.5 = 8,721.8.",
    "mc": 0,
-   "src": "https://www.sbs.com.au/news/live-blog/rba-december-2026-interest-rates-decision-live/68mnpoxct"
+   "src": "https://www.marketindex.com.au/news/evening-wrap-asx-200-slumps-as-bank-shares-tumble-westpac-dives-5-on-ballooning"
   },
   {
    "c": "mat",
    "s": "Maths",
    "d": 1,
-   "q": "Australia Post's breach hit 5,000,000 customers and 335,000 staff. How many records is that in total?",
-   "a": "5335000",
+   "q": "Jack Clayton made 144 and 65 on Test debut. What was his match total?",
+   "a": "209",
    "w": [
-    "5035000",
-    "5350000",
-    "8350000"
+    "199",
+    "207",
+    "219"
    ],
-   "alt": [
-    "5,335,000"
-   ],
-   "f": "5,000,000 + 335,000 = 5,335,000.",
+   "alt": [],
+   "f": "144 + 65 = 209, the most by an Australian on Test debut.",
    "mc": 0,
-   "src": "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284"
+   "src": "https://wisden.com/series/australia-vs-new-zealand-m-202627/cricket-news/jack-clayton-106-year-record-hundred-fifty-test-debut-aus-vs-nz"
   },
   {
    "c": "mat",
    "s": "Maths",
    "d": 3,
-   "q": "The new Spider-Verse trailer had 272.5 million views in 24 hours, beating Moana 2's 173.7 million. By how many million?",
-   "a": "98.8",
+   "q": "Each side freed 500 prisoners on day one and 502 on day two. How many people were freed in total over the two days?",
+   "a": "2004",
    "w": [
-    "88.8",
-    "99.2",
-    "108.8"
+    "1002",
+    "2002",
+    "2104"
    ],
    "alt": [
-    "98.8 million"
+    "2,004"
    ],
-   "f": "272.5 − 173.7 = 98.8 million, a record for an animated film.",
+   "f": "(500 + 502) × 2 = 2,004.",
    "mc": 0,
-   "src": "https://deadline.com/2026/12/spider-man-beyond-the-spider-verse-trailer-record-1237244519/"
+   "src": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
   },
   {
    "c": "spo",
    "s": "Sport",
    "d": 1,
-   "q": "Who won Formula 1's season-ending Abu Dhabi Grand Prix?",
-   "a": "Max Verstappen",
+   "q": "Who beat Tyson Fury on points in Cardiff?",
+   "a": "Anthony Joshua",
    "w": [
-    "Oscar Piastri",
-    "Kimi Antonelli",
-    "George Russell"
+    "Oleksandr Usyk",
+    "Deontay Wilder",
+    "Daniel Dubois"
    ],
    "alt": [],
-   "f": "He passed Piastri on the second-last lap after starting fourth.",
+   "f": "Joshua won the vacant WBA title to become a three-time heavyweight champion.",
    "mc": 1,
-   "src": "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-grand-prix-race-result/"
+   "src": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight"
   },
   {
    "c": "spo",
    "s": "Sport",
    "d": 2,
-   "q": "Who won golf's Australian Open at Kingston Heath in a playoff?",
-   "a": "Joaquin Niemann",
+   "q": "Which team beat the San Antonio Spurs 94-84 to win the NBA Cup?",
+   "a": "Boston Celtics",
    "w": [
-    "Ryo Hisatsune",
-    "Rory McIlroy",
-    "Min Woo Lee"
+    "New York Knicks",
+    "Milwaukee Bucks",
+    "Los Angeles Lakers"
    ],
    "alt": [],
-   "f": "It was the Chilean's second Australian Open, after 2023.",
+   "f": "It was Boston's first NBA Cup; Wembanyama scored 30 in defeat.",
    "mc": 1,
-   "src": "https://www.tsn.ca/golf/article/niemann-holds-off-hisatsune-in-playoff-for-2nd-australian-open-title-n1-50700672/"
+   "src": "https://turnto10.com/sports/boston-celtics/celtics-deny-victor-wembanyama-in-another-trophy-bid-top-spurs-94-84-for-nba-cup-title-december-11-2026"
   },
   {
    "c": "spo",
    "s": "Sport",
    "d": 1,
-   "q": "Which team won the WBBL final by one wicket at North Sydney Oval?",
-   "a": "Sydney Sixers",
+   "q": "The first Big Bash match played outside Australia was in Chennai. In which country is Chennai?",
+   "a": "India",
    "w": [
-    "Perth Scorchers",
-    "Adelaide Strikers",
-    "Brisbane Heat"
+    "Sri Lanka",
+    "Bangladesh",
+    "Pakistan"
    ],
    "alt": [],
-   "f": "They became the first club to win three WBBL titles; Ash Gardner starred.",
+   "f": "The Perth Scorchers beat the Melbourne Renegades in the season opener.",
    "mc": 1,
-   "src": "https://www.outlookindia.com/sports/cricket/wbbl-2026-final-sydney-sixers-beat-perth-scorchers-ashleigh-gardner"
+   "src": "https://www.wdbo.com/news/business/big-bash-breaks-new/IHZWSHKZGU2FZC3XF7DWCARMX4/"
   },
   {
    "c": "spo",
    "s": "Sport",
    "d": 3,
-   "q": "David Benavidez stopped Michal Cieslak to add which cruiserweight belt to his WBA and WBO titles?",
-   "a": "WBC",
+   "q": "Jack Clayton is the first Australian in how many years to score a hundred and a fifty on Test debut?",
+   "a": "106",
    "w": [
-    "IBF",
-    "IBO",
-    "WBU"
+    "56",
+    "76",
+    "126"
    ],
    "alt": [],
-   "f": "He is now unbeaten in 33 fights and called out Australia's Jai Opetaia.",
+   "f": "Herbie Collins did it in 1920; the Perth Test was drawn.",
    "mc": 1,
-   "src": "https://aljazeera.com/sports/2026/12/6/david-benavidez-stops-michal-cieslak-to-win-wbc-cruiserweight-belt"
+   "src": "https://wisden.com/series/australia-vs-new-zealand-m-202627/cricket-news/jack-clayton-106-year-record-hundred-fifty-test-debut-aus-vs-nz"
   },
   {
    "c": "mus",
    "s": "Music",
-   "d": 2,
-   "q": "Kevin Godley, who died aged 81, was a co-founder of which band?",
-   "a": "10cc",
-   "w": [
-    "Roxy Music",
-    "Wings",
-    "The Moody Blues"
-   ],
-   "alt": [],
-   "f": "He co-wrote 'I'm Not in Love' and later directed music videos with Lol Creme.",
-   "mc": 1,
-   "src": "https://www.itv.com/news/2026-12-06/10cc-drummer-kevin-godley-dies-aged-81"
-  },
-  {
-   "c": "mus",
-   "s": "Music",
    "d": 1,
-   "q": "Which Christmas song returned to No. 1 on the US Billboard Hot 100?",
-   "a": "All I Want for Christmas Is You",
+   "q": "Which Wham! song returned to No. 1 on the UK singles chart?",
+   "a": "Last Christmas",
    "w": [
-    "Last Christmas",
-    "Jingle Bell Rock",
-    "Rockin' Around the Christmas Tree"
+    "Wake Me Up Before You Go-Go",
+    "Club Tropicana",
+    "Careless Whisper"
    ],
    "alt": [],
-   "f": "Mariah Carey's hit has now spent 23 weeks at No. 1 in total.",
+   "f": "This Christmas is 10 years since George Michael's death.",
    "mc": 1,
-   "src": "https://www.billboard.com/lists/mariah-carey-gta-6-jimmy-fallon-chart-highlights-dec-12-2026/"
+   "src": "https://www.officialcharts.com/chart-news/wham-last-christmas-number-1-elton-john-cmat-new-peak-2026/"
   },
   {
    "c": "mus",
    "s": "Music",
    "d": 3,
-   "q": "Which singer announced 'A Quiet Celebration', billed as a final Australian tour, playing Brisbane on 9 April?",
-   "a": "Paul Simon",
+   "q": "Whose album 'NITROUS' debuted at No. 1 on the US Billboard 200?",
+   "a": "Don Toliver",
    "w": [
-    "Bob Dylan",
-    "Neil Young",
-    "James Taylor"
+    "Travis Scott",
+    "Future",
+    "Lil Baby"
    ],
    "alt": [],
-   "f": "Each show opens with his album 'Seven Psalms' played in full.",
+   "f": "It was his second No. 1 album of 2026, after 'OCTANE'.",
    "mc": 1,
-   "src": "https://www.abc.net.au/news/2026-12-07/paul-simon-quiet-celebration-2027-final-australian-tour-dates/107469090"
+   "src": "https://www.revolt.tv/article/don-toliver-nitrous-debuts-no-1-billboard-200-chart"
+  },
+  {
+   "c": "mus",
+   "s": "Music",
+   "d": 3,
+   "q": "Elton John reworked 'Step Into Christmas' with which Irish singer?",
+   "a": "CMAT",
+   "w": [
+    "Hozier",
+    "Sinéad O'Connor",
+    "Dermot Kennedy"
+   ],
+   "alt": [],
+   "f": "The original was released in 1973.",
+   "mc": 1,
+   "src": "https://www.officialcharts.com/chart-news/elton-john-cmat-step-into-christmas-number-1-midweek/"
   },
   {
    "c": "fil",
    "s": "Pop culture",
    "d": 1,
-   "q": "Who directed 'The Odyssey', which led the Golden Globe nominations?",
-   "a": "Christopher Nolan",
+   "q": "Which game won Game of the Year at The Game Awards?",
+   "a": "Grand Theft Auto VI",
    "w": [
-    "Denis Villeneuve",
-    "Ridley Scott",
-    "Greta Gerwig"
+    "Resident Evil Requiem",
+    "007 First Light",
+    "Phantom Blade Zero"
    ],
    "alt": [],
-   "f": "The 84th Golden Globes are on 10 January 2027.",
+   "f": "It broke Clair Obscur: Expedition 33's record for most wins.",
    "mc": 1,
-   "src": "https://au.variety.com/2026/film/news/golden-globes-nominations-2027-the-odyssey-beef-43338/"
+   "src": "https://www.kuow.org/npr-news/2026-12-10/the-game-awards-all-2026-winners-and-nominees"
   },
   {
    "c": "fil",
    "s": "Pop culture",
    "d": 3,
-   "q": "Which Netflix series led the Golden Globe TV nominations with five?",
-   "a": "Beef",
-   "w": [
-    "Stranger Things",
-    "The Bear",
-    "Wednesday"
-   ],
-   "alt": [],
-   "f": "'La Bola Negra' and 'The Invite' each had seven film nominations.",
-   "mc": 1,
-   "src": "https://au.variety.com/2026/film/news/golden-globes-nominations-2027-the-odyssey-beef-43338/"
-  },
-  {
-   "c": "fil",
-   "s": "Pop culture",
-   "d": 2,
-   "q": "Which film topped the US box office for a third straight weekend?",
-   "a": "The Hunger Games: Sunrise on the Reaping",
+   "q": "Which Angel Studios film knocked the Hunger Games prequel off the top of the US box office?",
+   "a": "Zero A.D.",
    "w": [
     "Violent Night 2",
     "Hexed",
-    "Wicked: For Good"
+    "Bad Day"
    ],
    "alt": [],
-   "f": "It has passed US$500 million worldwide.",
+   "f": "It opened with about US$14 million.",
    "mc": 1,
-   "src": "https://www.boxofficepro.com/weekend-box-office-hunger-games-takes-its-third-crown/"
+   "src": "https://www.the-numbers.com/box-office-chart/daily/2026/12/13"
+  },
+  {
+   "c": "fil",
+   "s": "Pop culture",
+   "d": 2,
+   "q": "'Avengers: Doomsday' opens the same weekend as the third film in which series, dubbed 'Dunesday'?",
+   "a": "Dune",
+   "w": [
+    "Avatar",
+    "The Hunger Games",
+    "Spider-Verse"
+   ],
+   "alt": [],
+   "f": "'Dune: Part Three' has exclusive use of US IMAX screens for three weeks.",
+   "mc": 1,
+   "src": "https://www.bostonglobe.com/2026/12/14/arts/dune-avengers-doomsday-opening-weekend/"
   }
  ]
 }
